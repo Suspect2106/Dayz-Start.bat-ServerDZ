@@ -12,7 +12,7 @@ set profiles=profiles
 
 title %serverName% batch
 
-cd /d "%serverLocation%"
+cd "%serverLocation%"
 
 echo (%time%) %serverName% started.
 
