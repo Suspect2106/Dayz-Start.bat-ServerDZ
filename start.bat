@@ -22,6 +22,7 @@ start "DayZ Server" /min "DayZServer_x64.exe" ^
   -port=%serverPort% ^
   -profiles=%profiles% ^
   -cpuCount=%serverCPU% ^
+  -BEPath=battleye ^
   -dologs -adminlog -netlog -freezecheck ^
   -mod=@CF   Delete this line if you have no mods, i just left it here for reference. If you delete it also delete the " ^ " from line above after freezecheck
 :: 4 hours (14400s) minus a bit for graceful shutdown
